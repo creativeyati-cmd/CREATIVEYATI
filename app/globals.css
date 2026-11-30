@@ -822,7 +822,6 @@ html[data-theme="light"] .carousel-shell { background:#fff; }
 .home-courses>p { max-width:580px; color:var(--muted-foreground); }
 .course-hero { display:grid; grid-template-columns:1fr minmax(340px,.85fr); gap:clamp(34px,7vw,90px); align-items:center; margin-top:36px; }
 .course-hero>img { width:100%; aspect-ratio:16/9; object-fit:cover; }
-.course-hero .button { display:inline-flex; align-items:center; justify-content:center; min-width:180px; min-height:52px; font-size:.95rem; font-weight:600; }
 .course-meta { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; margin:28px 0; }
 .course-meta dt { color:var(--muted); font-size:.68rem; text-transform:uppercase; }
 .course-meta dd { margin:4px 0 0; }

@@ -86,7 +86,7 @@ export default async function AcademyPage() {
         <h3>{course.title}</h3>
         {(course.shortDescription || course.short_description) && <p>{course.shortDescription || course.short_description}</p>}
         <p className="academy-price">{priceLabel(course)}</p>
-        <Link className="inline-link" href={`/courses/${course.slug}`}>{priceLabel(course) === "Free" ? "Start learning" : "Buy course"}</Link>
+        <Link className="inline-link" href={`/courses/${course.slug}`}>See what is inside</Link>
       </article>)}</div> : <p>Courses are being prepared. Check back shortly, or get in touch to be told when the first one opens.</p>}
       <h2 style={{ marginTop: "56px" }}>What is included</h2>
       <ul className="academy-list">{copy.includes.map((item) => <li key={item}>{item}</li>)}</ul>

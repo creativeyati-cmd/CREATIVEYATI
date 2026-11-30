@@ -9,6 +9,8 @@ import ProfileAvatar from "./ProfileAvatar";
 // course. Each context gets its own link set and calls to action rather than one
 // compromised menu. The desktop bar reads these; the mobile sheet flattens them.
 const studioLinks = [
+  { href: "/work", label: "Work", icon: "video" },
+  { href: "/services", label: "Services", icon: "settings" },
   {
     href: "/academy",
     label: "Academy",
@@ -20,8 +22,6 @@ const studioLinks = [
       { href: "/verify", label: "Verify a certificate", description: "Check a serial from any certificate" },
     ],
   },
-  { href: "/work", label: "Work", icon: "video" },
-  { href: "/services", label: "Services", icon: "settings" },
   { href: "/about", label: "About", icon: "user" },
   { href: "/contact", label: "Contact", icon: "mail" },
 ];
