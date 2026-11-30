@@ -4,7 +4,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
 import "./public-header.css";
 
-const links = [["/", "Home"], ["/work", "Portfolio"], ["/services", "Services"], ["/academy", "Academy"], ["/courses", "Courses"], ["/about", "About"], ["/contact", "Contact"]];
+const links = [["/academy", "Academy"], ["/", "Home"], ["/work", "Portfolio"], ["/services", "Services"], ["/courses", "Courses"], ["/about", "About"], ["/contact", "Contact"]];
 
 export default function PublicHeader({ signedIn = false }) {
   const pathname = usePathname();
